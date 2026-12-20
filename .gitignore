@@ -10,3 +10,5 @@ mlartifacts/
 __pycache__/
 .pytest_cache/
 *.pkl
+
+predictions/
