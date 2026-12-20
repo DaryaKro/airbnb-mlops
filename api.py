@@ -4,15 +4,16 @@ import pandas as pd
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from pydantic import BaseModel
+from typing import Optional
 
 class Listing(BaseModel):
     latitude: float
     longitude: float
     accommodates: int
-    bathrooms: float | None
-    bedrooms: float | None
-    beds: float | None
-    minimum_nights: float | None
+    bathrooms: Optional[float]
+    bedrooms: Optional[float]
+    beds: Optional[float]
+    minimum_nights: Optional[float]
     neighbourhood_cleansed: str
     property_type: str
     room_type: str
