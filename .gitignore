@@ -5,5 +5,7 @@ __pycache__/
 data/
 .DS_Store
 secretkeys.py
-
+mlruns/
+mlartifacts/
+__pycache__/
 *.pkl
